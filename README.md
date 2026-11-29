@@ -10,7 +10,9 @@
 > - The Winstrap copy carries Microsoft's standard font EULA text (see below), but is distributed in an MIT-licensed project.
 >
 > (You may use this font as permitted by the EULA for the product in which this font is included to display and print content. You may only (i) embed this font in content as permitted by the embedding restrictions included in this font; and (ii) temporarily download this font to a printer or other output device to help print content.)
+> 
 > This implies that the font is MIT, though that is unconfirmed.
+> 
 > If this repo is requested to be removed, I will comply as soon as I can.
 
 # Microsoft Symbols

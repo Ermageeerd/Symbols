@@ -6,4 +6,4 @@
 
 Symbols is a permissive replacement for Segoe UI Symbol and Segoe MDL2 Assets.
 
-[Microsoft's Open Source Fonts](https://github.com/Microsoft/fonts)
+* [Microsoft's Open Source Fonts](https://github.com/Microsoft/fonts)
